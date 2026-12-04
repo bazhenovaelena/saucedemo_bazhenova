@@ -26,7 +26,6 @@ class LoginPage(BasePage):
         self.input(self.PASSWORD, password)
         self.click(self.LOGIN_BUTTON)
         return ProductsPage(self.driver)
-
     def get_error_text(self):
         return self.driver.find_element(*self.ERROR_MESSAGE).text
 
