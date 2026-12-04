@@ -1,7 +1,6 @@
 from selenium.webdriver import Keys
 from selenium.webdriver.common.by import By
 
-
 def test_by_id(browser):
     browser.get('https://www.saucedemo.com/')
 
